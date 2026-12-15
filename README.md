@@ -87,7 +87,7 @@ accessibility/
 
 ## 许可证
 
-```text
+```
 Copyright 2025 The FreeBSD Foundation.
 
 Redistribution and use in source (AsciiDoc) and 'compiled' forms (HTML, PDF,
